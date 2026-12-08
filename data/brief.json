@@ -1,154 +1,154 @@
 {
   "status": "AUTO · PARTIAL",
-  "updated_at": "2026-12-07 12:11 Asia/Taipei",
+  "updated_at": "2026-12-08 16:07 Asia/Taipei",
   "bluf": {
     "headline": "CHRIS 觀點｜Risk-Off",
-    "brief": "CHRIS 觀點｜Risk-Off。同日收盤漲跌：S&P 500 -1.47%、NASDAQ -2.37%、SOX -6.40%；科技與半導體未同步領先大盤。 VIX 21.67：波動升高 2Y–10Y (10Y−2Y) +22.0 bp（2026-12-03） 10Y–30Y (30Y−10Y) +34.0 bp（2026-12-03） 2Y–30Y (30Y−2Y) +56.0 bp（2026-12-03） 10Y−EFFR +119.0 bp（2026-12-03） DXY 當日 +0.08%；美元走強 黃金當日 +0.26%。 WTI 當日 +1.47%。 判讀僅反映已公布數據與單日變動；不推論資金流向或未來走勢。",
+    "brief": "CHRIS 觀點｜Risk-Off。同日收盤漲跌：S&P 500 -1.02%、NASDAQ -1.49%、SOX -3.96%；科技與半導體未同步領先大盤。 VIX 23.26：波動升高 2Y–10Y (10Y−2Y) +22.0 bp（2026-12-07） 10Y–30Y (30Y−10Y) +36.0 bp（2026-12-07） 2Y–30Y (30Y−2Y) +58.0 bp（2026-12-07） 10Y−EFFR +112.0 bp（2026-12-04） DXY 當日 +0.08%；美元走強 黃金當日 +0.42%。 WTI 當日 +0.64%。 判讀僅反映已公布數據與單日變動；不推論資金流向或未來走勢。",
     "theme": "Rule-based · Verified Inputs · Risk-Off"
   },
-  "risk_note": "US Treasury 與 VIX 使用官方發布資料；EFFR 使用 New York Fed 官方資料。股指、FX、商品與產業 ETF 為公開市場行情來源，非交易所授權即時 feed。MOVE 使用 Investing.com 公開延遲歷史行情，非官方 ICE API。 新鮮度門檻：7 個日曆日；各資料日期可能不同。USD/TWD: SOURCE ERROR；",
+  "risk_note": "US Treasury 與 VIX 使用官方發布資料；EFFR 使用 New York Fed 官方資料。股指、FX、商品與產業 ETF 為公開市場行情來源，非交易所授權即時 feed。MOVE 使用 Investing.com 公開延遲歷史行情，非官方 ICE API。 新鮮度門檻：7 個日曆日；各資料日期可能不同。",
   "tickers": [
     {
       "name": "S&P 500",
-      "value": "7,297.07",
-      "change": "-1.47%",
+      "value": "7,222.54",
+      "change": "-1.02%",
       "tone": "down",
       "status": "VERIFIED",
-      "as_of": "2026-12-04",
-      "source": "Yahoo Finance public market feed"
-    },
-    {
-      "name": "NASDAQ",
-      "value": "24,186.78",
-      "change": "-2.37%",
-      "tone": "down",
-      "status": "VERIFIED",
-      "as_of": "2026-12-04",
-      "source": "Yahoo Finance public market feed"
-    },
-    {
-      "name": "SOX",
-      "value": "9,362.48",
-      "change": "-6.40%",
-      "tone": "down",
-      "status": "VERIFIED",
-      "as_of": "2026-12-04",
-      "source": "Yahoo Finance public market feed"
-    },
-    {
-      "name": "US 10Y",
-      "value": "5.08%",
-      "change": "2026-12-03",
-      "tone": "up",
-      "status": "VERIFIED",
-      "as_of": "2026-12-03",
-      "source": "U.S. Department of the Treasury"
-    },
-    {
-      "name": "DXY",
-      "value": "104.99",
-      "change": "+0.08%",
-      "tone": "up",
-      "status": "VERIFIED",
-      "as_of": "2026-12-06",
-      "source": "Yahoo Finance public market feed"
-    },
-    {
-      "name": "USD/TWD",
-      "value": "33.01",
-      "change": "SOURCE ERROR",
-      "tone": "warn",
-      "status": "SOURCE ERROR",
       "as_of": "2026-12-07",
       "source": "Yahoo Finance public market feed"
     },
     {
-      "name": "GOLD",
-      "value": "3,793.20",
-      "change": "+0.26%",
+      "name": "NASDAQ",
+      "value": "23,826.04",
+      "change": "-1.49%",
+      "tone": "down",
+      "status": "VERIFIED",
+      "as_of": "2026-12-07",
+      "source": "Yahoo Finance public market feed"
+    },
+    {
+      "name": "SOX",
+      "value": "8,991.85",
+      "change": "-3.96%",
+      "tone": "down",
+      "status": "VERIFIED",
+      "as_of": "2026-12-07",
+      "source": "Yahoo Finance public market feed"
+    },
+    {
+      "name": "US 10Y",
+      "value": "5.01%",
+      "change": "2026-12-07",
       "tone": "up",
       "status": "VERIFIED",
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-07",
+      "source": "U.S. Department of the Treasury"
+    },
+    {
+      "name": "DXY",
+      "value": "104.72",
+      "change": "+0.08%",
+      "tone": "up",
+      "status": "VERIFIED",
+      "as_of": "2026-12-08",
+      "source": "Yahoo Finance public market feed"
+    },
+    {
+      "name": "USD/TWD",
+      "value": "32.97",
+      "change": "-0.22%",
+      "tone": "down",
+      "status": "VERIFIED",
+      "as_of": "2026-12-08",
+      "source": "Yahoo Finance public market feed"
+    },
+    {
+      "name": "GOLD",
+      "value": "3,800.80",
+      "change": "+0.42%",
+      "tone": "up",
+      "status": "VERIFIED",
+      "as_of": "2026-12-08",
       "source": "Yahoo Finance public market feed"
     },
     {
       "name": "WTI",
-      "value": "84.37",
-      "change": "+1.47%",
+      "value": "82.11",
+      "change": "+0.64%",
       "tone": "up",
       "status": "VERIFIED",
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-08",
       "source": "Yahoo Finance public market feed"
     },
     {
       "name": "VIX",
-      "value": "21.67",
-      "change": "2026-12-04",
+      "value": "23.26",
+      "change": "2026-12-07",
       "tone": "up",
       "status": "VERIFIED",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "source": "Cboe Global Markets"
     },
     {
       "name": "MOVE",
-      "value": "90.43",
-      "change": "-2.47%",
-      "tone": "down",
+      "value": "94.25",
+      "change": "+4.22%",
+      "tone": "up",
       "status": "VERIFIED",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "source": "Investing.com · ICE BofAML MOVE · delayed public data",
       "source_url": "https://www.investing.com/indices/ice-bofaml-move-historical-data",
       "data_type": "DELAYED",
-      "change_pct": -2.47
+      "change_pct": 4.22
     },
     {
       "name": "Dow Jones",
-      "value": "50,760.79",
-      "change": "-0.77%",
+      "value": "50,420.61",
+      "change": "-0.67%",
       "tone": "down",
       "status": "VERIFIED",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "source": "Yahoo Finance public market feed"
     },
     {
       "name": "Russell 2000",
-      "value": "2,772.91",
-      "change": "-0.21%",
+      "value": "2,725.26",
+      "change": "-1.72%",
       "tone": "down",
       "status": "VERIFIED",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "source": "Yahoo Finance public market feed"
     },
     {
       "name": "Brent 期貨",
-      "value": "92.97",
-      "change": "+1.46%",
+      "value": "90.54",
+      "change": "+0.72%",
       "tone": "up",
       "status": "VERIFIED",
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-08",
       "source": "Yahoo Finance public market feed"
     }
   ],
   "risk": [
     {
       "name": "VIX",
-      "value": "21.67",
-      "label": "2026-12-04",
+      "value": "23.26",
+      "label": "2026-12-07",
       "tone": "up"
     },
     {
       "name": "US 10Y",
-      "value": "5.08%",
-      "label": "2026-12-03",
+      "value": "5.01%",
+      "label": "2026-12-07",
       "tone": "up"
     },
     {
       "name": "MOVE",
-      "value": "90.43",
-      "label": "2026-12-04 · DELAYED",
-      "tone": "down",
+      "value": "94.25",
+      "label": "2026-12-07 · DELAYED",
+      "tone": "up",
       "status": "VERIFIED",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "source": "Investing.com · ICE BofAML MOVE · delayed public data"
     }
   ],
@@ -156,31 +156,31 @@
     {
       "title": "中文翻譯暫時無法取得",
       "summary": "SOURCE ERROR",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjNrUmhFM3BNZmhxLU51THZNZl9DckdMbzB0YUF0QlN6N0F2WklrRU56Y2I4RUc5cFhRRzNMQlVaQU1lZmczNDd1UEk2LXUwS0ZQeVdJZFNHeFZhNzBXTEo0OHQ0b2x2SkxncGJBNDQybTg4UUZyTS1Ta3NIWEFPZDB0RGk5SmlNMTBncQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOWdaZS1hdlZUWUNLdG1lTnpJbXUxV1FXWXJ6YTNLQUNYWHoyY2lEa1JpalFzSGQyLUVTY0s0WnA1ZHhMTXQ0U3hKQUtJZ2N3WGYzUTZKVF9jT2FKV21jREpzRHZvN0x4STFxc2k4OHR2bXF5czZ5RE1QbUtoaXA0NTk3LU5FTV9IR09YeG9vM1JldTVfbTZqSlAzRm9qV1FJMERJZDVhT3laeC1uaXdqdDNiM2d2bUVPbDVZ?oc=5",
       "source": "Reuters"
     },
     {
       "title": "中文翻譯暫時無法取得",
       "summary": "SOURCE ERROR",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5",
       "source": "Reuters"
     },
     {
       "title": "中文翻譯暫時無法取得",
       "summary": "SOURCE ERROR",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYmNoYVFYNUZLNExjdkptakF3ZG56TTdFN0Rkck8wY2JqVENNZF9GSnZvdEw4UmtKQmc0NDlVWkNwN1Z6X01wb2h2MmJMdGx5bXh3WFVUbmVEN2M4empIQkNFSi1fSG51U053eHdfOGlzT0NGMFpJWWdaZFVqcFdmalAtRHVKOTE2azJFMzBFU1VLTGJoeDlaSWpOckxWOU1G?oc=5",
       "source": "Reuters"
     },
     {
       "title": "中文翻譯暫時無法取得",
       "summary": "SOURCE ERROR",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNckFvQmhjWGpTZUlPMXBxSHNYTEVka2NsTFFKUUFrWWF6MUU2SUxQVDZWRjhZMmtpcXVPQXBDX2hxY3NVMUhBMFpHS291Y3hNVk9Zb1R6Q3p3OW5hcm96a09yYVRMenI0NDJuZ3NKWUVRRW5DWjVxZU9yeDQ1X2NRbHNNcmpCX3ItLWkzNnhjSFR0WTJCeGJqZ0htaEFEZWh6XzFyRk9wdzlMckJCT19idWIxaXFCYkdnNTg2Ml9Zaw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYlFfNGpLQ1JWV2NLSFhxMVlhQ1lJWmxiYllqNDJPdWpvUVN3b1JBYjlhQnJad0Q1VTNKa2ZrUVBuelBWdHBPQU9XOTMwUmEzWDlXS2paNGl6dHRDdXh6bl9nWkhLd2VJZmRicm5reHBLRF9vQ2xkMW5RVFJXdDdIRzJaRHliaWRkLTlvWU1ibGthNm1sNEd0bTRmZXJNdzVGSjZtbU9n?oc=5",
       "source": "Reuters"
     },
     {
       "title": "中文翻譯暫時無法取得",
       "summary": "SOURCE ERROR",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWTM1UDRnQ1RFTkUyZ3pXNF85TWtvUzJwRUlFVTJzMWRzeV9iVXhnc2Y5US00bWUzZllOWGdfZ2hyTnZHT3c3MmtGaGVhajJoNWViTjVOLWxrR2dpYmNmeGNlX2dlWmNYbmNtN2ZtY1pGNXhzLUd3N1hTdlVmWE0teExkX1Ftb0xfNlRJRzhyZGpaMnFLR1h1RnRIckdFRjI3WmdETG9WbDZFazF6RTR0cjNhcGxrSlM5UmdsYm13?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPamxSdTdOWE1JMERGOHJXUUwwTTZXYWtUVmJFeXJiVkVUNGJydm04a2xiM1A3dHdKaUhhRnY1di1YdHBXM0xfWEsxeVd3dU5QQm1abXJtQ2VTWlFFaWdPRTI5NVVkdWM1c2hKT1p4M1hTdG45Zksta2ZORmFWcEx4eXRMZU1NNGl1VkR5SWVkV1hfR1c4OGxxVW1MZmFncWduY29BZ0FZZjFIbGdUcTJ4Vm95UVpGbGhuWGVfNGVya2xsRGE0dDZBUzNLbmg?oc=5",
       "source": "Reuters"
     }
   ],
@@ -208,109 +208,109 @@
   ],
   "sectors": [
     {
-      "name": "醫療保健",
-      "change": 1.57,
+      "name": "通訊服務",
+      "change": 1.74,
       "status": "VERIFIED",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "source": "Yahoo Finance · SPDR sector ETF proxy (not GICS index return)"
     },
     {
-      "name": "房地產",
-      "change": 1.07,
+      "name": "醫療保健",
+      "change": -0.02,
       "status": "VERIFIED",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "source": "Yahoo Finance · SPDR sector ETF proxy (not GICS index return)"
     },
     {
       "name": "必需消費",
-      "change": 1.0,
+      "change": -0.18,
       "status": "VERIFIED",
-      "as_of": "2026-12-04",
-      "source": "Yahoo Finance · SPDR sector ETF proxy (not GICS index return)"
-    },
-    {
-      "name": "原材料",
-      "change": 0.75,
-      "status": "VERIFIED",
-      "as_of": "2026-12-04",
-      "source": "Yahoo Finance · SPDR sector ETF proxy (not GICS index return)"
-    },
-    {
-      "name": "能源",
-      "change": 0.13,
-      "status": "VERIFIED",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "source": "Yahoo Finance · SPDR sector ETF proxy (not GICS index return)"
     },
     {
       "name": "金融",
-      "change": -0.27,
+      "change": -0.35,
       "status": "VERIFIED",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
+      "source": "Yahoo Finance · SPDR sector ETF proxy (not GICS index return)"
+    },
+    {
+      "name": "房地產",
+      "change": -0.38,
+      "status": "VERIFIED",
+      "as_of": "2026-12-07",
       "source": "Yahoo Finance · SPDR sector ETF proxy (not GICS index return)"
     },
     {
       "name": "公用事業",
-      "change": -0.54,
+      "change": -0.56,
       "status": "VERIFIED",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "source": "Yahoo Finance · SPDR sector ETF proxy (not GICS index return)"
     },
     {
-      "name": "通訊服務",
-      "change": -0.55,
+      "name": "能源",
+      "change": -0.67,
       "status": "VERIFIED",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
+      "source": "Yahoo Finance · SPDR sector ETF proxy (not GICS index return)"
+    },
+    {
+      "name": "原材料",
+      "change": -1.65,
+      "status": "VERIFIED",
+      "as_of": "2026-12-07",
       "source": "Yahoo Finance · SPDR sector ETF proxy (not GICS index return)"
     },
     {
       "name": "非必需消費",
-      "change": -0.68,
+      "change": -2.18,
       "status": "VERIFIED",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "source": "Yahoo Finance · SPDR sector ETF proxy (not GICS index return)"
     },
     {
       "name": "工業",
-      "change": -0.96,
+      "change": -2.19,
       "status": "VERIFIED",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "source": "Yahoo Finance · SPDR sector ETF proxy (not GICS index return)"
     },
     {
       "name": "資訊科技",
-      "change": -3.76,
+      "change": -2.23,
       "status": "VERIFIED",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "source": "Yahoo Finance · SPDR sector ETF proxy (not GICS index return)"
     }
   ],
   "rates": [
     {
       "name": "US 2Y",
-      "value": "4.86%",
-      "date": "2026-12-03",
+      "value": "4.79%",
+      "date": "2026-12-07",
       "status": "VERIFIED",
       "source": "U.S. Treasury"
     },
     {
       "name": "US 10Y",
-      "value": "5.08%",
-      "date": "2026-12-03",
+      "value": "5.01%",
+      "date": "2026-12-07",
       "status": "VERIFIED",
       "source": "U.S. Treasury"
     },
     {
       "name": "US 30Y",
-      "value": "5.42%",
-      "date": "2026-12-03",
+      "value": "5.37%",
+      "date": "2026-12-07",
       "status": "VERIFIED",
       "source": "U.S. Treasury"
     },
     {
       "name": "EFFR",
       "value": "3.89%",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "status": "VERIFIED",
       "source": "Federal Reserve Bank of New York"
     },
@@ -318,20 +318,20 @@
       "name": "2Y–10Y (10Y−2Y)",
       "value": "+22.0 bp",
       "value_bp": 22.0,
-      "date": "2026-12-03",
+      "date": "2026-12-07",
       "status": "VERIFIED",
       "formula": "(US 10Y - US 2Y) × 100",
       "derived": true,
       "inputs": {
         "US 10Y": {
-          "value": 5.08,
-          "as_of": "2026-12-03",
+          "value": 5.01,
+          "as_of": "2026-12-07",
           "status": "VERIFIED",
           "source": "U.S. Treasury"
         },
         "US 2Y": {
-          "value": 4.86,
-          "as_of": "2026-12-03",
+          "value": 4.79,
+          "as_of": "2026-12-07",
           "status": "VERIFIED",
           "source": "U.S. Treasury"
         }
@@ -340,22 +340,22 @@
     },
     {
       "name": "10Y–30Y (30Y−10Y)",
-      "value": "+34.0 bp",
-      "value_bp": 34.0,
-      "date": "2026-12-03",
+      "value": "+36.0 bp",
+      "value_bp": 36.0,
+      "date": "2026-12-07",
       "status": "VERIFIED",
       "formula": "(US 30Y - US 10Y) × 100",
       "derived": true,
       "inputs": {
         "US 30Y": {
-          "value": 5.42,
-          "as_of": "2026-12-03",
+          "value": 5.37,
+          "as_of": "2026-12-07",
           "status": "VERIFIED",
           "source": "U.S. Treasury"
         },
         "US 10Y": {
-          "value": 5.08,
-          "as_of": "2026-12-03",
+          "value": 5.01,
+          "as_of": "2026-12-07",
           "status": "VERIFIED",
           "source": "U.S. Treasury"
         }
@@ -364,22 +364,22 @@
     },
     {
       "name": "2Y–30Y (30Y−2Y)",
-      "value": "+56.0 bp",
-      "value_bp": 56.0,
-      "date": "2026-12-03",
+      "value": "+58.0 bp",
+      "value_bp": 58.0,
+      "date": "2026-12-07",
       "status": "VERIFIED",
       "formula": "(US 30Y - US 2Y) × 100",
       "derived": true,
       "inputs": {
         "US 30Y": {
-          "value": 5.42,
-          "as_of": "2026-12-03",
+          "value": 5.37,
+          "as_of": "2026-12-07",
           "status": "VERIFIED",
           "source": "U.S. Treasury"
         },
         "US 2Y": {
-          "value": 4.86,
-          "as_of": "2026-12-03",
+          "value": 4.79,
+          "as_of": "2026-12-07",
           "status": "VERIFIED",
           "source": "U.S. Treasury"
         }
@@ -388,22 +388,22 @@
     },
     {
       "name": "10Y−EFFR",
-      "value": "+119.0 bp",
-      "value_bp": 119.0,
-      "date": "2026-12-03",
+      "value": "+112.0 bp",
+      "value_bp": 112.0,
+      "date": "2026-12-04",
       "status": "VERIFIED",
       "formula": "(US 10Y - EFFR) × 100",
       "derived": true,
       "inputs": {
         "US 10Y": {
-          "value": 5.08,
-          "as_of": "2026-12-03",
+          "value": 5.01,
+          "as_of": "2026-12-04",
           "status": "VERIFIED",
           "source": "U.S. Treasury"
         },
         "EFFR": {
           "value": 3.89,
-          "as_of": "2026-12-03",
+          "as_of": "2026-12-04",
           "status": "VERIFIED",
           "source": "Federal Reserve Bank of New York"
         }
@@ -414,20 +414,20 @@
   "commodities": [
     {
       "name": "WTI",
-      "value": "84.37",
-      "change": "+1.47%",
+      "value": "82.11",
+      "change": "+0.64%",
       "tone": "up",
       "status": "VERIFIED",
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-08",
       "source": "Yahoo Finance public market feed"
     },
     {
       "name": "GOLD",
-      "value": "3,793.20",
-      "change": "+0.26%",
+      "value": "3,800.80",
+      "change": "+0.42%",
       "tone": "up",
       "status": "VERIFIED",
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-08",
       "source": "Yahoo Finance public market feed"
     }
   ],
@@ -462,7 +462,7 @@
       "event": "貿易收支",
       "original_title": "Trade Balance",
       "actual": null,
-      "forecast": "-119.4B",
+      "forecast": "-119.3B",
       "previous": "-105.0B",
       "status": "VERIFIED",
       "source": "Forex Factory / Fair Economy",
@@ -474,7 +474,7 @@
       "event": "成屋銷售",
       "original_title": "Existing Home Sales",
       "actual": null,
-      "forecast": "3.67B",
+      "forecast": "3.65B",
       "previous": "3.75M",
       "status": "VERIFIED",
       "source": "Forex Factory / Fair Economy",
@@ -582,7 +582,7 @@
       "event": "初領失業救濟金人數",
       "original_title": "Unemployment Claims",
       "actual": null,
-      "forecast": "193K",
+      "forecast": "192K",
       "previous": "181K",
       "status": "VERIFIED",
       "source": "Forex Factory / Fair Economy",
@@ -592,15 +592,15 @@
   "vol_signals": [
     [
       "VIX",
-      "21.67"
+      "23.26"
     ],
     [
       "MOVE",
-      "90.43 · 2026-12-04 · DELAYED"
+      "94.25 · 2026-12-07 · DELAYED"
     ],
     [
       "US 10Y",
-      "5.08%"
+      "5.01%"
     ],
     [
       "Regime",
@@ -612,15 +612,15 @@
     ],
     [
       "10Y–30Y (30Y−10Y)",
-      "+34.0 bp"
+      "+36.0 bp"
     ],
     [
       "2Y–30Y (30Y−2Y)",
-      "+56.0 bp"
+      "+58.0 bp"
     ],
     [
       "10Y−EFFR",
-      "+119.0 bp"
+      "+112.0 bp"
     ]
   ],
   "fed": [
@@ -630,7 +630,7 @@
     ],
     [
       "Data Date",
-      "2026-12-03"
+      "2026-12-04"
     ],
     [
       "Source",
@@ -640,41 +640,41 @@
   "levels": [
     {
       "name": "S&P 500",
-      "text": "7,297.07"
+      "text": "7,222.54"
     },
     {
       "name": "NASDAQ",
-      "text": "24,186.78"
+      "text": "23,826.04"
     },
     {
       "name": "SOX",
-      "text": "9,362.48"
+      "text": "8,991.85"
     },
     {
       "name": "US 10Y",
-      "text": "5.08%"
+      "text": "5.01%"
     },
     {
       "name": "DXY",
-      "text": "104.99"
+      "text": "104.72"
     }
   ],
-  "chris_view": "CHRIS 觀點｜Risk-Off。同日收盤漲跌：S&P 500 -1.47%、NASDAQ -2.37%、SOX -6.40%；科技與半導體未同步領先大盤。 VIX 21.67：波動升高 2Y–10Y (10Y−2Y) +22.0 bp（2026-12-03） 10Y–30Y (30Y−10Y) +34.0 bp（2026-12-03） 2Y–30Y (30Y−2Y) +56.0 bp（2026-12-03） 10Y−EFFR +119.0 bp（2026-12-03） DXY 當日 +0.08%；美元走強 黃金當日 +0.26%。 WTI 當日 +1.47%。 判讀僅反映已公布數據與單日變動；不推論資金流向或未來走勢。",
+  "chris_view": "CHRIS 觀點｜Risk-Off。同日收盤漲跌：S&P 500 -1.02%、NASDAQ -1.49%、SOX -3.96%；科技與半導體未同步領先大盤。 VIX 23.26：波動升高 2Y–10Y (10Y−2Y) +22.0 bp（2026-12-07） 10Y–30Y (30Y−10Y) +36.0 bp（2026-12-07） 2Y–30Y (30Y−2Y) +58.0 bp（2026-12-07） 10Y−EFFR +112.0 bp（2026-12-04） DXY 當日 +0.08%；美元走強 黃金當日 +0.42%。 WTI 當日 +0.64%。 判讀僅反映已公布數據與單日變動；不推論資金流向或未來走勢。",
   "sources": [
     {
       "name": "U.S. Treasury",
       "ok": true,
-      "note": "Official · 2026-12-03"
+      "note": "Official · 2026-12-07"
     },
     {
       "name": "Cboe VIX",
       "ok": true,
-      "note": "Official · 2026-12-04"
+      "note": "Official · 2026-12-07"
     },
     {
       "name": "New York Fed EFFR",
       "ok": true,
-      "note": "Official · 2026-12-03"
+      "note": "Official · 2026-12-04"
     },
     {
       "name": "Yahoo Market Feed",
@@ -684,7 +684,7 @@
     {
       "name": "MOVE",
       "ok": true,
-      "note": "Investing.com · ICE BofAML MOVE · delayed public data · VERIFIED · 2026-12-04",
+      "note": "Investing.com · ICE BofAML MOVE · delayed public data · VERIFIED · 2026-12-07",
       "url": "https://www.investing.com/indices/ice-bofaml-move-historical-data"
     },
     {
@@ -760,8 +760,6 @@
   ],
   "history": {
     "dates": [
-      "11-04",
-      "11-05",
       "11-06",
       "11-09",
       "11-10",
@@ -779,11 +777,11 @@
       "11-30",
       "12-01",
       "12-02",
-      "12-03"
+      "12-03",
+      "12-04",
+      "12-07"
     ],
     "dgs10": [
-      4.9,
-      4.84,
       4.86,
       4.88,
       4.98,
@@ -801,11 +799,11 @@
       4.93,
       5.06,
       5.07,
-      5.08
+      5.08,
+      5.01,
+      5.01
     ],
     "vix": [
-      16.61,
-      28.18,
       25.64,
       19.92,
       19.46,
@@ -819,37 +817,39 @@
       26.62,
       26.36,
       28.29,
-      23.81,
-      21.96,
-      19.26,
-      18.38,
-      18.46
+      23.76,
+      21.85,
+      19.08,
+      18.21,
+      18.46,
+      21.67,
+      23.26
     ]
   },
   "curve": [
-    4.86,
-    5.08,
-    5.42
+    4.79,
+    5.01,
+    5.37
   ],
   "spreads": [
     {
       "name": "2Y–10Y (10Y−2Y)",
       "value": "+22.0 bp",
       "value_bp": 22.0,
-      "date": "2026-12-03",
+      "date": "2026-12-07",
       "status": "VERIFIED",
       "formula": "(US 10Y - US 2Y) × 100",
       "derived": true,
       "inputs": {
         "US 10Y": {
-          "value": 5.08,
-          "as_of": "2026-12-03",
+          "value": 5.01,
+          "as_of": "2026-12-07",
           "status": "VERIFIED",
           "source": "U.S. Treasury"
         },
         "US 2Y": {
-          "value": 4.86,
-          "as_of": "2026-12-03",
+          "value": 4.79,
+          "as_of": "2026-12-07",
           "status": "VERIFIED",
           "source": "U.S. Treasury"
         }
@@ -858,22 +858,22 @@
     },
     {
       "name": "10Y–30Y (30Y−10Y)",
-      "value": "+34.0 bp",
-      "value_bp": 34.0,
-      "date": "2026-12-03",
+      "value": "+36.0 bp",
+      "value_bp": 36.0,
+      "date": "2026-12-07",
       "status": "VERIFIED",
       "formula": "(US 30Y - US 10Y) × 100",
       "derived": true,
       "inputs": {
         "US 30Y": {
-          "value": 5.42,
-          "as_of": "2026-12-03",
+          "value": 5.37,
+          "as_of": "2026-12-07",
           "status": "VERIFIED",
           "source": "U.S. Treasury"
         },
         "US 10Y": {
-          "value": 5.08,
-          "as_of": "2026-12-03",
+          "value": 5.01,
+          "as_of": "2026-12-07",
           "status": "VERIFIED",
           "source": "U.S. Treasury"
         }
@@ -882,22 +882,22 @@
     },
     {
       "name": "2Y–30Y (30Y−2Y)",
-      "value": "+56.0 bp",
-      "value_bp": 56.0,
-      "date": "2026-12-03",
+      "value": "+58.0 bp",
+      "value_bp": 58.0,
+      "date": "2026-12-07",
       "status": "VERIFIED",
       "formula": "(US 30Y - US 2Y) × 100",
       "derived": true,
       "inputs": {
         "US 30Y": {
-          "value": 5.42,
-          "as_of": "2026-12-03",
+          "value": 5.37,
+          "as_of": "2026-12-07",
           "status": "VERIFIED",
           "source": "U.S. Treasury"
         },
         "US 2Y": {
-          "value": 4.86,
-          "as_of": "2026-12-03",
+          "value": 4.79,
+          "as_of": "2026-12-07",
           "status": "VERIFIED",
           "source": "U.S. Treasury"
         }
@@ -906,22 +906,22 @@
     },
     {
       "name": "10Y−EFFR",
-      "value": "+119.0 bp",
-      "value_bp": 119.0,
-      "date": "2026-12-03",
+      "value": "+112.0 bp",
+      "value_bp": 112.0,
+      "date": "2026-12-04",
       "status": "VERIFIED",
       "formula": "(US 10Y - EFFR) × 100",
       "derived": true,
       "inputs": {
         "US 10Y": {
-          "value": 5.08,
-          "as_of": "2026-12-03",
+          "value": 5.01,
+          "as_of": "2026-12-04",
           "status": "VERIFIED",
           "source": "U.S. Treasury"
         },
         "EFFR": {
           "value": 3.89,
-          "as_of": "2026-12-03",
+          "as_of": "2026-12-04",
           "status": "VERIFIED",
           "source": "Federal Reserve Bank of New York"
         }
@@ -937,75 +937,75 @@
   "analysis": {
     "inputs": {
       "S&P 500": {
-        "value": 7297.07,
-        "change_pct": -1.47,
-        "as_of": "2026-12-04",
+        "value": 7222.54,
+        "change_pct": -1.02,
+        "as_of": "2026-12-07",
         "status": "VERIFIED",
         "source": "Yahoo Finance public market feed"
       },
       "NASDAQ": {
-        "value": 24186.78,
-        "change_pct": -2.37,
-        "as_of": "2026-12-04",
+        "value": 23826.04,
+        "change_pct": -1.49,
+        "as_of": "2026-12-07",
         "status": "VERIFIED",
         "source": "Yahoo Finance public market feed"
       },
       "SOX": {
-        "value": 9362.48,
-        "change_pct": -6.4,
-        "as_of": "2026-12-04",
+        "value": 8991.85,
+        "change_pct": -3.96,
+        "as_of": "2026-12-07",
         "status": "VERIFIED",
         "source": "Yahoo Finance public market feed"
       },
       "VIX": {
-        "value": 21.67,
+        "value": 23.26,
         "change_pct": null,
-        "as_of": "2026-12-04",
+        "as_of": "2026-12-07",
         "status": "VERIFIED",
         "source": "Cboe Global Markets"
       },
       "DXY": {
-        "value": 104.99,
+        "value": 104.72,
         "change_pct": 0.08,
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-08",
         "status": "VERIFIED",
         "source": "Yahoo Finance public market feed"
       },
       "GOLD": {
-        "value": 3793.2,
-        "change_pct": 0.26,
-        "as_of": "2026-12-06",
+        "value": 3800.8,
+        "change_pct": 0.42,
+        "as_of": "2026-12-08",
         "status": "VERIFIED",
         "source": "Yahoo Finance public market feed"
       },
       "WTI": {
-        "value": 84.37,
-        "change_pct": 1.47,
-        "as_of": "2026-12-06",
+        "value": 82.11,
+        "change_pct": 0.64,
+        "as_of": "2026-12-08",
         "status": "VERIFIED",
         "source": "Yahoo Finance public market feed"
       },
       "US 2Y": {
-        "value": 4.86,
-        "as_of": "2026-12-03",
+        "value": 4.79,
+        "as_of": "2026-12-07",
         "status": "VERIFIED",
         "source": "U.S. Treasury"
       },
       "US 10Y": {
-        "value": 5.08,
-        "as_of": "2026-12-03",
+        "value": 5.01,
+        "as_of": "2026-12-07",
         "status": "VERIFIED",
         "source": "U.S. Treasury"
       },
       "US 30Y": {
-        "value": 5.42,
-        "as_of": "2026-12-03",
+        "value": 5.37,
+        "as_of": "2026-12-07",
         "status": "VERIFIED",
         "source": "U.S. Treasury"
       },
       "EFFR": {
         "value": 3.89,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "status": "VERIFIED",
         "source": "Federal Reserve Bank of New York"
       }
@@ -1020,7 +1020,7 @@
           "SOX"
         ],
         "status": "VERIFIED",
-        "text": "同日收盤漲跌：S&P 500 -1.47%、NASDAQ -2.37%、SOX -6.40%；科技與半導體未同步領先大盤。"
+        "text": "同日收盤漲跌：S&P 500 -1.02%、NASDAQ -1.49%、SOX -3.96%；科技與半導體未同步領先大盤。"
       },
       {
         "name": "Volatility",
@@ -1029,7 +1029,7 @@
           "VIX"
         ],
         "status": "VERIFIED",
-        "text": "VIX 21.67：波動升高"
+        "text": "VIX 23.26：波動升高"
       },
       {
         "name": "2Y–10Y (10Y−2Y)",
@@ -1039,7 +1039,7 @@
           "US 10Y",
           "US 2Y"
         ],
-        "text": "2Y–10Y (10Y−2Y) +22.0 bp（2026-12-03）"
+        "text": "2Y–10Y (10Y−2Y) +22.0 bp（2026-12-07）"
       },
       {
         "name": "10Y–30Y (30Y−10Y)",
@@ -1049,7 +1049,7 @@
           "US 30Y",
           "US 10Y"
         ],
-        "text": "10Y–30Y (30Y−10Y) +34.0 bp（2026-12-03）"
+        "text": "10Y–30Y (30Y−10Y) +36.0 bp（2026-12-07）"
       },
       {
         "name": "2Y–30Y (30Y−2Y)",
@@ -1059,7 +1059,7 @@
           "US 30Y",
           "US 2Y"
         ],
-        "text": "2Y–30Y (30Y−2Y) +56.0 bp（2026-12-03）"
+        "text": "2Y–30Y (30Y−2Y) +58.0 bp（2026-12-07）"
       },
       {
         "name": "10Y−EFFR",
@@ -1069,7 +1069,7 @@
           "US 10Y",
           "EFFR"
         ],
-        "text": "10Y−EFFR +119.0 bp（2026-12-03）"
+        "text": "10Y−EFFR +112.0 bp（2026-12-04）"
       },
       {
         "name": "Dollar",
@@ -1087,7 +1087,7 @@
           "GOLD"
         ],
         "status": "VERIFIED",
-        "text": "黃金當日 +0.26%。"
+        "text": "黃金當日 +0.42%。"
       },
       {
         "name": "Oil",
@@ -1096,7 +1096,7 @@
           "WTI"
         ],
         "status": "VERIFIED",
-        "text": "WTI 當日 +1.47%。"
+        "text": "WTI 當日 +0.64%。"
       }
     ],
     "rules": {
@@ -1112,7 +1112,6 @@
     {
       "name": "S&P 500",
       "dates": [
-        "2026-09-11",
         "2026-09-14",
         "2026-09-15",
         "2026-09-16",
@@ -1171,10 +1170,10 @@
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-07"
       ],
       "values": [
-        7656.97998046875,
         7619.97998046875,
         7585.72998046875,
         7551.81005859375,
@@ -1233,16 +1232,16 @@
         7404.2001953125,
         7401.259765625,
         7405.97998046875,
-        7297.06982421875
+        7297.06982421875,
+        7222.5400390625
       ],
       "status": "VERIFIED",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "source": "Yahoo Finance public market feed"
     },
     {
       "name": "NASDAQ",
       "dates": [
-        "2026-09-11",
         "2026-09-14",
         "2026-09-15",
         "2026-09-16",
@@ -1301,10 +1300,10 @@
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-07"
       ],
       "values": [
-        26333.0390625,
         26186.41015625,
         25981.5703125,
         25978.4296875,
@@ -1363,16 +1362,16 @@
         24800.05078125,
         24689.009765625,
         24773.01953125,
-        24186.779296875
+        24186.779296875,
+        23826.0390625
       ],
       "status": "VERIFIED",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "source": "Yahoo Finance public market feed"
     },
     {
       "name": "SOX",
       "dates": [
-        "2026-09-11",
         "2026-09-14",
         "2026-09-15",
         "2026-09-16",
@@ -1431,10 +1430,10 @@
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-07"
       ],
       "values": [
-        11824.0,
         11131.2802734375,
         11175.5498046875,
         11246.1103515625,
@@ -1493,17 +1492,16 @@
         9883.1904296875,
         9626.7998046875,
         10002.2900390625,
-        9362.48046875
+        9362.48046875,
+        8991.849609375
       ],
       "status": "VERIFIED",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "source": "Yahoo Finance public market feed"
     },
     {
       "name": "US 10Y",
       "dates": [
-        "2026-09-08",
-        "2026-09-09",
         "2026-09-10",
         "2026-09-11",
         "2026-09-14",
@@ -1561,11 +1559,11 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07"
       ],
       "values": [
-        4.8,
-        4.83,
         4.95,
         4.96,
         4.97,
@@ -1623,18 +1621,18 @@
         4.93,
         5.06,
         5.07,
-        5.08
+        5.08,
+        5.01,
+        5.01
       ],
       "status": "VERIFIED",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-07",
       "source": "U.S. Treasury",
       "unit": "%"
     },
     {
       "name": "DXY",
       "dates": [
-        "2026-09-27",
-        "2026-09-28",
         "2026-09-29",
         "2026-09-30",
         "2026-10-01",
@@ -1692,11 +1690,11 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08"
       ],
       "values": [
-        null,
-        101.19999694824219,
         101.37000274658203,
         101.44999694824219,
         102.0999984741211,
@@ -1754,17 +1752,17 @@
         104.83999633789062,
         105.04000091552734,
         104.9000015258789,
-        104.98500061035156
+        null,
+        104.63999938964844,
+        104.7249984741211
       ],
       "status": "VERIFIED",
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-08",
       "source": "Yahoo Finance public market feed"
     }
   ],
   "move_history": {
     "dates": [
-      "2026-11-05",
-      "2026-11-06",
       "2026-11-09",
       "2026-11-10",
       "2026-11-12",
@@ -1782,11 +1780,10 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07"
     ],
     "values": [
-      97.92,
-      92.77,
       85.98,
       92.43,
       98.43,
@@ -1804,10 +1801,11 @@
       90.55,
       89.43,
       92.72,
-      90.43
+      90.43,
+      94.25
     ],
     "status": "VERIFIED",
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-07",
     "source": "Investing.com · ICE BofAML MOVE · delayed public data",
     "source_url": "https://www.investing.com/indices/ice-bofaml-move-historical-data",
     "error": null
@@ -1816,228 +1814,228 @@
     "us": [
       {
         "name": "S&P 500",
-        "value": "7,297.07",
-        "change": "-1.47%",
+        "value": "7,222.54",
+        "change": "-1.02%",
         "tone": "down",
         "status": "VERIFIED",
-        "as_of": "2026-12-04",
+        "as_of": "2026-12-07",
         "source": "Yahoo Finance public market feed"
       },
       {
         "name": "NASDAQ",
-        "value": "24,186.78",
-        "change": "-2.37%",
+        "value": "23,826.04",
+        "change": "-1.49%",
         "tone": "down",
         "status": "VERIFIED",
-        "as_of": "2026-12-04",
+        "as_of": "2026-12-07",
         "source": "Yahoo Finance public market feed"
       },
       {
         "name": "Dow Jones",
-        "value": "50,760.79",
-        "change": "-0.77%",
+        "value": "50,420.61",
+        "change": "-0.67%",
         "tone": "down",
         "status": "VERIFIED",
-        "as_of": "2026-12-04",
+        "as_of": "2026-12-07",
         "source": "Yahoo Finance public market feed"
       },
       {
         "name": "Russell 2000",
-        "value": "2,772.91",
-        "change": "-0.21%",
+        "value": "2,725.26",
+        "change": "-1.72%",
         "tone": "down",
         "status": "VERIFIED",
-        "as_of": "2026-12-04",
+        "as_of": "2026-12-07",
         "source": "Yahoo Finance public market feed"
       },
       {
         "name": "SOX",
-        "value": "9,362.48",
-        "change": "-6.40%",
+        "value": "8,991.85",
+        "change": "-3.96%",
         "tone": "down",
         "status": "VERIFIED",
-        "as_of": "2026-12-04",
+        "as_of": "2026-12-07",
         "source": "Yahoo Finance public market feed"
       }
     ],
     "asia": [
       {
         "name": "台灣加權",
-        "value": "39,483.79",
-        "change": "SOURCE ERROR",
-        "tone": "warn",
-        "status": "SOURCE ERROR",
-        "as_of": "2026-12-07",
+        "value": "38,976.81",
+        "change": "+0.23%",
+        "tone": "up",
+        "status": "VERIFIED",
+        "as_of": "2026-12-08",
         "source": "Yahoo Finance public market feed"
       },
       {
         "name": "日經225",
-        "value": "59,856.28",
-        "change": "SOURCE ERROR",
-        "tone": "warn",
-        "status": "SOURCE ERROR",
-        "as_of": "2026-12-07",
+        "value": "60,012.33",
+        "change": "+0.65%",
+        "tone": "up",
+        "status": "VERIFIED",
+        "as_of": "2026-12-08",
         "source": "Yahoo Finance public market feed"
       },
       {
         "name": "韓國KOSPI",
-        "value": "5,284.15",
-        "change": "SOURCE ERROR",
-        "tone": "warn",
-        "status": "SOURCE ERROR",
-        "as_of": "2026-12-07",
+        "value": "5,328.41",
+        "change": "+2.00%",
+        "tone": "up",
+        "status": "VERIFIED",
+        "as_of": "2026-12-08",
         "source": "Yahoo Finance public market feed"
       },
       {
         "name": "香港恆生",
-        "value": "22,273.01",
-        "change": "SOURCE ERROR",
-        "tone": "warn",
-        "status": "SOURCE ERROR",
-        "as_of": "2026-12-07",
+        "value": "22,564.28",
+        "change": "+0.95%",
+        "tone": "up",
+        "status": "VERIFIED",
+        "as_of": "2026-12-08",
         "source": "Yahoo Finance public market feed"
       },
       {
         "name": "新加坡海峽",
-        "value": "4,953.23",
-        "change": "SOURCE ERROR",
-        "tone": "warn",
-        "status": "SOURCE ERROR",
-        "as_of": "2026-12-07",
+        "value": "4,930.44",
+        "change": "-0.24%",
+        "tone": "down",
+        "status": "VERIFIED",
+        "as_of": "2026-12-08",
         "source": "Yahoo Finance public market feed"
       },
       {
         "name": "澳洲ASX 200",
-        "value": "9,160.60",
-        "change": "SOURCE ERROR",
-        "tone": "warn",
-        "status": "SOURCE ERROR",
-        "as_of": "2026-12-07",
+        "value": "9,135.80",
+        "change": "-0.07%",
+        "tone": "down",
+        "status": "VERIFIED",
+        "as_of": "2026-12-08",
         "source": "Yahoo Finance public market feed"
       }
     ],
     "europe": [
       {
         "name": "STOXX Europe 600",
-        "value": "656.60",
-        "change": "-0.01%",
+        "value": "654.99",
+        "change": "-0.25%",
         "tone": "down",
         "status": "VERIFIED",
-        "as_of": "2026-12-04",
+        "as_of": "2026-12-07",
         "source": "Yahoo Finance public market feed"
       },
       {
         "name": "德國DAX",
-        "value": "25,917.05",
-        "change": "+0.40%",
-        "tone": "up",
+        "value": "25,799.36",
+        "change": "-0.45%",
+        "tone": "down",
         "status": "VERIFIED",
-        "as_of": "2026-12-04",
+        "as_of": "2026-12-07",
         "source": "Yahoo Finance public market feed"
       },
       {
         "name": "法國CAC 40",
-        "value": "8,347.40",
-        "change": "-0.22%",
+        "value": "8,346.75",
+        "change": "-0.01%",
         "tone": "down",
         "status": "VERIFIED",
-        "as_of": "2026-12-04",
+        "as_of": "2026-12-07",
         "source": "Yahoo Finance public market feed"
       },
       {
         "name": "英國FTSE 100",
-        "value": "10,976.30",
-        "change": "+0.46%",
+        "value": "10,976.90",
+        "change": "+0.01%",
         "tone": "up",
         "status": "VERIFIED",
-        "as_of": "2026-12-04",
+        "as_of": "2026-12-07",
         "source": "Yahoo Finance public market feed"
       }
     ],
     "fx": [
       {
         "name": "DXY",
-        "value": "104.99",
+        "value": "104.72",
         "change": "+0.08%",
         "tone": "up",
         "status": "VERIFIED",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-08",
         "source": "Yahoo Finance public market feed"
       },
       {
         "name": "EUR/USD",
-        "value": "1.08",
-        "change": "SOURCE ERROR",
-        "tone": "warn",
-        "status": "SOURCE ERROR",
-        "as_of": "2026-12-07",
+        "value": "1.09",
+        "change": "+0.38%",
+        "tone": "up",
+        "status": "VERIFIED",
+        "as_of": "2026-12-08",
         "source": "Yahoo Finance public market feed"
       },
       {
         "name": "USD/JPY",
-        "value": "160.87",
-        "change": "SOURCE ERROR",
-        "tone": "warn",
-        "status": "SOURCE ERROR",
-        "as_of": "2026-12-07",
+        "value": "160.52",
+        "change": "-0.14%",
+        "tone": "down",
+        "status": "VERIFIED",
+        "as_of": "2026-12-08",
         "source": "Yahoo Finance public market feed"
       },
       {
         "name": "AUD/USD",
         "value": "0.66",
-        "change": "SOURCE ERROR",
-        "tone": "warn",
-        "status": "SOURCE ERROR",
-        "as_of": "2026-12-07",
+        "change": "-0.11%",
+        "tone": "down",
+        "status": "VERIFIED",
+        "as_of": "2026-12-08",
         "source": "Yahoo Finance public market feed"
       },
       {
         "name": "USD/TWD",
-        "value": "33.01",
-        "change": "SOURCE ERROR",
-        "tone": "warn",
-        "status": "SOURCE ERROR",
-        "as_of": "2026-12-07",
+        "value": "32.97",
+        "change": "-0.22%",
+        "tone": "down",
+        "status": "VERIFIED",
+        "as_of": "2026-12-08",
         "source": "Yahoo Finance public market feed"
       }
     ],
     "energy": [
       {
         "name": "WTI",
-        "value": "84.37",
-        "change": "+1.47%",
+        "value": "82.11",
+        "change": "+0.64%",
         "tone": "up",
         "status": "VERIFIED",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-08",
         "source": "Yahoo Finance public market feed"
       },
       {
         "name": "Brent 期貨",
-        "value": "92.97",
-        "change": "+1.46%",
+        "value": "90.54",
+        "change": "+0.72%",
         "tone": "up",
         "status": "VERIFIED",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-08",
         "source": "Yahoo Finance public market feed"
       }
     ],
     "metals": [
       {
         "name": "GOLD",
-        "value": "3,793.20",
-        "change": "+0.26%",
+        "value": "3,800.80",
+        "change": "+0.42%",
         "tone": "up",
         "status": "VERIFIED",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-08",
         "source": "Yahoo Finance public market feed"
       },
       {
         "name": "白銀期貨",
-        "value": "46.04",
-        "change": "+0.78%",
+        "value": "45.79",
+        "change": "+2.60%",
         "tone": "up",
         "status": "VERIFIED",
-        "as_of": "2026-12-06",
+        "as_of": "2026-12-08",
         "source": "Yahoo Finance public market feed"
       },
       {
@@ -2131,6 +2129,13 @@
       "status": "VERIFIED",
       "items": [
         {
+          "title": " Philip R. Lane: Interview with Le Monde",
+          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+          "as_of": "2026-12-08 15:30",
+          "source": "ECB",
+          "status": "VERIFIED"
+        },
+        {
           "title": " Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
           "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
           "as_of": "2026-12-04 21:00",
@@ -2184,21 +2189,14 @@
           "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
           "as_of": "2026-12-01 16:00",
           "source": "ECB",
-          "status": "VERIFIED"
+          "status": "STALE"
         },
         {
           "title": " Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
           "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
           "as_of": "2026-11-30 22:30",
           "source": "ECB",
-          "status": "VERIFIED"
-        },
-        {
-          "title": " Piero Cipollone: Interview with The Asian Banker",
-          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-          "as_of": "2026-11-30 18:00",
-          "source": "ECB",
-          "status": "VERIFIED"
+          "status": "STALE"
         }
       ]
     },
@@ -2209,23 +2207,44 @@
       "status": "VERIFIED",
       "items": [
         {
-          "title": "Kioxia shares surge on $13.7 bln buyback, U.S. listing plans",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/kioxia-shares-surge-13-7-035243314.html?.tsrc=rss",
-          "as_of": "2026-12-07 11:52",
+          "title": "Asian stocks advance after Nvidia and other AI stocks drag Wall St lower",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-other-051009080.html?.tsrc=rss",
+          "as_of": "2026-12-08 13:10",
           "source": "Yahoo Asia",
           "status": "VERIFIED"
         },
         {
           "title": "BC-Nikkei 225 Futures",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/bc-nikkei-225-futures-210116427.html?.tsrc=rss",
-          "as_of": "2026-12-07 05:01",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/bc-nikkei-225-futures-233013594.html?.tsrc=rss",
+          "as_of": "2026-12-08 07:30",
           "source": "Yahoo Asia",
           "status": "VERIFIED"
         },
         {
           "title": "Japan Has a Lot of Value, This Fund Manager Says. Where He’s Investing.",
           "url": "https://finance.yahoo.com/m/2ddf44d5-3a53-3feb-a04a-a57e5ce6f4f6/japan-has-a-lot-of-value%2C.html?.tsrc=rss",
-          "as_of": "2026-12-06 05:40",
+          "as_of": "2026-12-08 05:26",
+          "source": "Yahoo Asia",
+          "status": "VERIFIED"
+        },
+        {
+          "title": "Kioxia Stocks Rise 4.07% on 2.2 Trillion Yen Buyback and U.S. Listing Plan",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/kioxia-stocks-rise-4-07-190009271.html?.tsrc=rss",
+          "as_of": "2026-12-08 03:00",
+          "source": "Yahoo Asia",
+          "status": "VERIFIED"
+        },
+        {
+          "title": "Somber AI Mood Clouds Asian Stock Markets",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/somber-ai-mood-clouds-asian-104623285.html?.tsrc=rss",
+          "as_of": "2026-12-07 18:46",
+          "source": "Yahoo Asia",
+          "status": "VERIFIED"
+        },
+        {
+          "title": "Kioxia shares surge on $13.7 bln buyback, U.S. listing plans",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/kioxia-shares-surge-13-7-035243314.html?.tsrc=rss",
+          "as_of": "2026-12-07 11:52",
           "source": "Yahoo Asia",
           "status": "VERIFIED"
         },
@@ -2256,27 +2275,6 @@
           "as_of": "2026-12-02 16:00",
           "source": "Yahoo Asia",
           "status": "VERIFIED"
-        },
-        {
-          "title": "Tech Strength Prevails on Asian Stock Markets",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/tech-strength-prevails-asian-stock-103638117.html?.tsrc=rss",
-          "as_of": "2026-12-01 18:36",
-          "source": "Yahoo Asia",
-          "status": "VERIFIED"
-        },
-        {
-          "title": "Akeso shares surge to nearly 7-week high after positive lung cancer trial data",
-          "url": "https://finance.yahoo.com/healthcare/articles/akeso-shares-surge-nearly-7-025134773.html?.tsrc=rss",
-          "as_of": "2026-12-01 10:51",
-          "source": "Yahoo Asia",
-          "status": "VERIFIED"
-        },
-        {
-          "title": "Kioxia Stocks Jump 12.38% as Nikkei Reclaims 60,000 on Memory Buying",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/kioxia-stocks-jump-12-38-183206658.html?.tsrc=rss",
-          "as_of": "2026-12-01 02:32",
-          "source": "Yahoo Asia",
-          "status": "VERIFIED"
         }
       ]
     },
@@ -2293,6 +2291,13 @@
       "source_url": "https://www.eia.gov/rss/todayinenergy.xml",
       "status": "VERIFIED",
       "items": [
+        {
+          "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
+          "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+          "as_of": "2026-12-07 22:00",
+          "source": "EIA",
+          "status": "VERIFIED"
+        },
         {
           "title": "Natural gas generation set summer record as renewables gained market share",
           "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
@@ -2319,7 +2324,7 @@
           "url": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
           "as_of": "2026-11-30 22:00",
           "source": "EIA",
-          "status": "VERIFIED"
+          "status": "STALE"
         },
         {
           "title": "Global electricity generation more than doubled from 2000 to 2025",
@@ -2351,10 +2356,10 @@
     "status": "VERIFIED",
     "items": [
       {
-        "title": "US stocks begin 23-hour trading in new era for Wall Street",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjNrUmhFM3BNZmhxLU51THZNZl9DckdMbzB0YUF0QlN6N0F2WklrRU56Y2I4RUc5cFhRRzNMQlVaQU1lZmczNDd1UEk2LXUwS0ZQeVdJZFNHeFZhNzBXTEo0OHQ0b2x2SkxncGJBNDQybTg4UUZyTS1Ta3NIWEFPZDB0RGk5SmlNMTBncQ?oc=5",
-        "as_of": "2026-12-07 10:42",
-        "published_at": "2026-12-07T02:42:15+00:00",
+        "title": "Nvidia lawyer says Megaspeed raised no 'red flags' during customer review",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOWdaZS1hdlZUWUNLdG1lTnpJbXUxV1FXWXJ6YTNLQUNYWHoyY2lEa1JpalFzSGQyLUVTY0s0WnA1ZHhMTXQ0U3hKQUtJZ2N3WGYzUTZKVF9jT2FKV21jREpzRHZvN0x4STFxc2k4OHR2bXF5czZ5RE1QbUtoaXA0NTk3LU5FTV9IR09YeG9vM1JldTVfbTZqSlAzRm9qV1FJMERJZDVhT3laeC1uaXdqdDNiM2d2bUVPbDVZ?oc=5",
+        "as_of": "2026-12-08 14:51",
+        "published_at": "2026-12-08T06:51:22+00:00",
         "source": "Reuters",
         "publisher_url": "https://www.reuters.com",
         "delivery": "Google News RSS",
@@ -2364,10 +2369,10 @@
         "translation_error": "HTTP Error 429: Too Many Requests"
       },
       {
-        "title": "Stocks slip on Nvidia filing delay",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
-        "as_of": "2026-12-05 07:55",
-        "published_at": "2026-12-04T23:55:33+00:00",
+        "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5",
+        "as_of": "2026-12-08 09:17",
+        "published_at": "2026-12-08T01:17:52+00:00",
         "source": "Reuters",
         "publisher_url": "https://www.reuters.com",
         "delivery": "Google News RSS",
@@ -2377,10 +2382,10 @@
         "translation_error": "HTTP Error 429: Too Many Requests"
       },
       {
-        "title": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw?oc=5",
-        "as_of": "2026-12-05 05:33",
-        "published_at": "2026-12-04T21:33:24+00:00",
+        "title": "Wall Street extends the trading day, faces test of overnight liquidity",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYmNoYVFYNUZLNExjdkptakF3ZG56TTdFN0Rkck8wY2JqVENNZF9GSnZvdEw4UmtKQmc0NDlVWkNwN1Z6X01wb2h2MmJMdGx5bXh3WFVUbmVEN2M4empIQkNFSi1fSG51U053eHdfOGlzT0NGMFpJWWdaZFVqcFdmalAtRHVKOTE2azJFMzBFU1VLTGJoeDlaSWpOckxWOU1G?oc=5",
+        "as_of": "2026-12-08 07:33",
+        "published_at": "2026-12-07T23:33:32+00:00",
         "source": "Reuters",
         "publisher_url": "https://www.reuters.com",
         "delivery": "Google News RSS",
@@ -2390,10 +2395,10 @@
         "translation_error": "HTTP Error 429: Too Many Requests"
       },
       {
-        "title": "As Huang falters before lawmakers, Nvidia board confronts governance test",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNckFvQmhjWGpTZUlPMXBxSHNYTEVka2NsTFFKUUFrWWF6MUU2SUxQVDZWRjhZMmtpcXVPQXBDX2hxY3NVMUhBMFpHS291Y3hNVk9Zb1R6Q3p3OW5hcm96a09yYVRMenI0NDJuZ3NKWUVRRW5DWjVxZU9yeDQ1X2NRbHNNcmpCX3ItLWkzNnhjSFR0WTJCeGJqZ0htaEFEZWh6XzFyRk9wdzlMckJCT19idWIxaXFCYkdnNTg2Ml9Zaw?oc=5",
-        "as_of": "2026-12-05 05:23",
-        "published_at": "2026-12-04T21:23:00+00:00",
+        "title": "COMMENTARY: Trading Day: AI, Nvidia jitters set gloomy tone",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYlFfNGpLQ1JWV2NLSFhxMVlhQ1lJWmxiYllqNDJPdWpvUVN3b1JBYjlhQnJad0Q1VTNKa2ZrUVBuelBWdHBPQU9XOTMwUmEzWDlXS2paNGl6dHRDdXh6bl9nWkhLd2VJZmRicm5reHBLRF9vQ2xkMW5RVFJXdDdIRzJaRHliaWRkLTlvWU1ibGthNm1sNEd0bTRmZXJNdzVGSjZtbU9n?oc=5",
+        "as_of": "2026-12-08 06:09",
+        "published_at": "2026-12-07T22:09:16+00:00",
         "source": "Reuters",
         "publisher_url": "https://www.reuters.com",
         "delivery": "Google News RSS",
@@ -2403,10 +2408,10 @@
         "translation_error": "HTTP Error 429: Too Many Requests"
       },
       {
-        "title": "FTSE 100 scales all-time high as defensive stocks cushion AI-led global tech rout",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWTM1UDRnQ1RFTkUyZ3pXNF85TWtvUzJwRUlFVTJzMWRzeV9iVXhnc2Y5US00bWUzZllOWGdfZ2hyTnZHT3c3MmtGaGVhajJoNWViTjVOLWxrR2dpYmNmeGNlX2dlWmNYbmNtN2ZtY1pGNXhzLUd3N1hTdlVmWE0teExkX1Ftb0xfNlRJRzhyZGpaMnFLR1h1RnRIckdFRjI3WmdETG9WbDZFazF6RTR0cjNhcGxrSlM5UmdsYm13?oc=5",
-        "as_of": "2026-12-05 03:17",
-        "published_at": "2026-12-04T19:17:53+00:00",
+        "title": "Tesla faces pressure to prove Cybercab, Optimus plans after SpaceX deal collapse",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPamxSdTdOWE1JMERGOHJXUUwwTTZXYWtUVmJFeXJiVkVUNGJydm04a2xiM1A3dHdKaUhhRnY1di1YdHBXM0xfWEsxeVd3dU5QQm1abXJtQ2VTWlFFaWdPRTI5NVVkdWM1c2hKT1p4M1hTdG45Zksta2ZORmFWcEx4eXRMZU1NNGl1VkR5SWVkV1hfR1c4OGxxVW1MZmFncWduY29BZ0FZZjFIbGdUcTJ4Vm95UVpGbGhuWGVfNGVya2xsRGE0dDZBUzNLbmg?oc=5",
+        "as_of": "2026-12-08 04:30",
+        "published_at": "2026-12-07T20:30:30+00:00",
         "source": "Reuters",
         "publisher_url": "https://www.reuters.com",
         "delivery": "Google News RSS",
@@ -2443,7 +2448,7 @@
     "url": "https://markets.newyorkfed.org/api/rates/all/latest.json",
     "lower": 3.75,
     "upper": 4.0,
-    "as_of": "2026-12-03"
+    "as_of": "2026-12-04"
   },
   "fedwatch": {
     "status": "NO FEED",
@@ -2555,7 +2560,7 @@
         "event": "貿易收支",
         "original_title": "Trade Balance",
         "actual": null,
-        "forecast": "-119.4B",
+        "forecast": "-119.3B",
         "previous": "-105.0B",
         "status": "VERIFIED",
         "source": "Forex Factory / Fair Economy",
@@ -2567,7 +2572,7 @@
         "event": "成屋銷售",
         "original_title": "Existing Home Sales",
         "actual": null,
-        "forecast": "3.67B",
+        "forecast": "3.65B",
         "previous": "3.75M",
         "status": "VERIFIED",
         "source": "Forex Factory / Fair Economy",
@@ -2675,7 +2680,7 @@
         "event": "初領失業救濟金人數",
         "original_title": "Unemployment Claims",
         "actual": null,
-        "forecast": "193K",
+        "forecast": "192K",
         "previous": "181K",
         "status": "VERIFIED",
         "source": "Forex Factory / Fair Economy",
@@ -2761,7 +2766,7 @@
       "name": "S&P 500",
       "low": 6910.39013671875,
       "high": 7619.3798828125,
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "status": "VERIFIED",
       "method": "Last 20 available observations: observed min/max; not support/resistance",
       "source": "Yahoo Finance public market feed",
@@ -2772,7 +2777,7 @@
       "name": "NASDAQ",
       "low": 22617.73046875,
       "high": 25466.189453125,
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "status": "VERIFIED",
       "method": "Last 20 available observations: observed min/max; not support/resistance",
       "source": "Yahoo Finance public market feed",
@@ -2783,7 +2788,7 @@
       "name": "SOX",
       "low": 8408.58984375,
       "high": 10564.1103515625,
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "status": "VERIFIED",
       "method": "Last 20 available observations: observed min/max; not support/resistance",
       "source": "Yahoo Finance public market feed",
@@ -2792,9 +2797,9 @@
     },
     {
       "name": "US 10Y",
-      "low": 4.84,
+      "low": 4.85,
       "high": 5.15,
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-07",
       "status": "VERIFIED",
       "method": "Last 20 available observations: observed min/max; not support/resistance",
       "source": "U.S. Treasury",
@@ -2803,9 +2808,9 @@
     },
     {
       "name": "DXY",
-      "low": 103.16999816894531,
+      "low": 103.48999786376953,
       "high": 105.04000091552734,
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-08",
       "status": "VERIFIED",
       "method": "Last 20 available observations: observed min/max; not support/resistance",
       "source": "Yahoo Finance public market feed",
@@ -2814,17 +2819,17 @@
     }
   ],
   "core_observations": [
-    "同日收盤漲跌：S&P 500 -1.47%、NASDAQ -2.37%、SOX -6.40%；科技與半導體未同步領先大盤。",
-    "VIX 21.67：波動升高",
-    "2Y–10Y (10Y−2Y) +22.0 bp（2026-12-03）",
-    "10Y–30Y (30Y−10Y) +34.0 bp（2026-12-03）",
-    "2Y–30Y (30Y−2Y) +56.0 bp（2026-12-03）",
-    "10Y−EFFR +119.0 bp（2026-12-03）",
+    "同日收盤漲跌：S&P 500 -1.02%、NASDAQ -1.49%、SOX -3.96%；科技與半導體未同步領先大盤。",
+    "VIX 23.26：波動升高",
+    "2Y–10Y (10Y−2Y) +22.0 bp（2026-12-07）",
+    "10Y–30Y (30Y−10Y) +36.0 bp（2026-12-07）",
+    "2Y–30Y (30Y−2Y) +58.0 bp（2026-12-07）",
+    "10Y−EFFR +112.0 bp（2026-12-04）",
     "DXY 當日 +0.08%；美元走強",
-    "黃金當日 +0.26%。",
-    "WTI 當日 +1.47%。"
+    "黃金當日 +0.42%。",
+    "WTI 當日 +0.64%。"
   ],
-  "report_date": "2026-12-07",
+  "report_date": "2026-12-08",
   "schema_version": "3.0",
   "coverage": {
     "status": "PARTIAL",
